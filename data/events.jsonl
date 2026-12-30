@@ -1,0 +1,5 @@
+{"format": "FHIR", "payload": {"resourceType": "Patient", "id": "synthetic-001"}}
+{"format": "FHIR", "payload": {"resourceType": "Observation", "id": "obs-1", "subject": {"reference": "Patient/synthetic-001"}, "code": {"coding": [{"code": "8867-4"}]}, "valueQuantity": {"value": 75, "unit": "beats/min"}}}
+{"format": "FHIR", "payload": {"resourceType": "Observation", "id": "obs-1", "meta": {"versionId": "2"}, "subject": {"reference": "Patient/synthetic-001"}, "code": {"coding": [{"code": "8867-4"}]}, "valueQuantity": {"value": 78, "unit": "beats/min"}}}
+{"format": "HL7", "payload": "MSH|^~\\&|DEMO|LAB|LAKE|DEMO|20260101||ORU^R01|message-1|P|2.5\rPID|1||synthetic-002\rOBX|1|NM|8867-4^Heart Rate||82|beats/min"}
+{"format": "FHIR", "payload": {"resourceType": "Observation", "id": "bad"}}
