@@ -1,0 +1,18 @@
+{
+  "ingestion": {
+    "accepted": 3,
+    "duplicate": 0,
+    "quarantine": 1,
+    "stale": 0,
+    "patient": 1
+  },
+  "gold": [
+    {
+      "code": "8867-4",
+      "unit": "beats/min",
+      "observations": 2,
+      "patients": 2,
+      "mean": 80.0
+    }
+  ]
+}
